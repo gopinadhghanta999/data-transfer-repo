@@ -1,0 +1,21 @@
+# Virtual env
+venv/
+.venv/
+
+# Python
+__pycache__/
+*.pyc
+
+# Logs
+logs/
+*.log
+
+# IDE
+.idea/
+.vscode/
+
+# OS
+.DS_Store
+
+profiles.yml
+.env
